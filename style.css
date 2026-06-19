@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    width: 1920px;
+    height: auto;
+    border: 1px solid;
+    margin: 0 auto;
+}
+nav{
+    width: 100%;
+    height: 100px;
+    background: #1B3764;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav_items1{
+    width: 20%;
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav_items2{
+    width: 40%;
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav_item{
+    width: 15%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: white;
+}
+.nav_button{
+    width: 15%;
+    height: 40px;
+    border-radius: 0px;
+    border: none;
+    background: #FFCA42;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header{
+    width: 100%;
+    height: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    background: #1B3764;
+    color: white;
+    font-size: 32px;
+}
+main{
+    width: 100%;
+    height: 2500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 100px;
+}
+.main_item{
+    width: 28%;
+    height: 900px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    border: 3px solid transparent;
+    transition: 1s all ease;
+    padding: 10px;
+}
+.main_item_name_price{
+    font-size: 24px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.main_item_name_pricep{
+    color: #FFCA42;
+    font-weight: bold;
+}
+.main_item_name_price_h2{
+    color: #1B3764;
+}
+.main_item_button{
+    width: 260px;
+    height: 60px;
+    align-self: flex-start;
+    background: white;
+    border: 1px solid #FFCA42;
+    color: #1B3764;
+    font-size: 19px;
+}
+.main_item_printed{
+    width: 100%;
+    display: flex;
+    color: #1B3764;
+    font-size: 24px;
+    gap: 10px;
+}
+.main_h2{
+    color: #1B3764;
+    font-size: 45px;
+    width: 100%;
+    text-align: center;
+}
+.main_item_desc{
+    color: #969AA0;
+    font-size: 19px;
+}
+.header_item{
+    width: 40%;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.header_button{
+    width: 200px;
+    height: 65px;
+    border-radius: 0px;
+    border: none;
+    background: #FFCA42;
+    font-size: 19px;
+}
+.header_items{
+    width: 60%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 24px;
+}
+.header_details{
+    width: 100%;
+}
+.header_p_italic{
+    font-style: italic;
+}
+.header_p_under{
+    text-decoration: underline;
+}
+section{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+section>h1{
+    width: 100%;
+    text-align: center;
+}
+section>p{
+    width: 100%;
+    text-align: center;
+}
+.section_info>button{
+    width: 300px;
+    height: 60px;
+    background: #1B3764;
+    color: white;
+}
+.section_info>input{
+    width: 400px;
+    height: 60px;
+}
+.section_item{
+    width: 60%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    background: #FFCA42;
+    
+}
+footer{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    background: #1B3764;
+    color:white;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+ul{
+    list-style: none;
+}
+.footer_item{
+    width: 200px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.footer_item_icon{
+    width: 200px;
+    height: 300px;
+    
+
+}
+.footer_item_icon_info{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.footer_item_icon>img{
+    width: 45px;
+    height: 45px;
+    border: 2px solid #FFCA42;
+}
+.footer_item_text{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.active{
+    border: 3px solid #FFCA42;
+}
+.tema{
+    width: 50px;
+    height: 50px;
+    background: url(https://foni.papik.pro/uploads/posts/2024-09/foni-papik-pro-kek8-p-kartinki-planeta-solntse-na-prozrachnom-fo-3.png);
+    background-size:100% 100% ;
+    position: absolute;
+    top: 30px;
+    left: 1800px;
+}
